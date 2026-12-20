@@ -1,0 +1,948 @@
+{
+"C0035": {
+"d": "Sensor de velocidade da roda dianteira esquerda",
+"s": 2,
+"c": [
+"Sensor ABS",
+"Anel de pulso",
+"Chicote"
+]
+},
+"C0040": {
+"d": "Sensor de velocidade da roda dianteira direita",
+"s": 2,
+"c": [
+"Sensor ABS",
+"Anel de pulso",
+"Chicote"
+]
+},
+"C0045": {
+"d": "Sensor de velocidade da roda traseira esquerda",
+"s": 2,
+"c": [
+"Sensor ABS",
+"Chicote"
+]
+},
+"C0050": {
+"d": "Sensor de velocidade da roda traseira direita",
+"s": 2,
+"c": [
+"Sensor ABS",
+"Chicote"
+]
+},
+"P0010": {
+"d": "Circuito do atuador do comando variável (VVT) admissão, banco 1",
+"s": 2,
+"c": [
+"Válvula solenoide OCV",
+"Chicote/conector",
+"Óleo sujo ou baixo"
+]
+},
+"P0011": {
+"d": "Comando de válvulas de admissão adiantado demais (VVT), banco 1",
+"s": 2,
+"c": [
+"Óleo baixo/sujo",
+"Válvula OCV travada",
+"Engrenagem VVT",
+"Corrente de comando esticada"
+]
+},
+"P0012": {
+"d": "Comando de válvulas de admissão atrasado demais (VVT), banco 1",
+"s": 2,
+"c": [
+"Óleo baixo/sujo",
+"Válvula OCV",
+"Engrenagem VVT"
+]
+},
+"P0014": {
+"d": "Comando de válvulas de escape adiantado demais, banco 1",
+"s": 2,
+"c": [
+"Óleo",
+"Válvula OCV de escape",
+"Corrente de comando"
+]
+},
+"P0016": {
+"d": "Correlação virabrequim × comando de válvulas, banco 1",
+"s": 2,
+"c": [
+"Corrente de comando esticada ou pulada",
+"Sensor de rotação ou de fase",
+"Válvula OCV"
+]
+},
+"P0030": {
+"d": "Circuito do aquecedor da sonda/sensor A/F B1S1",
+"s": 1,
+"c": [
+"Aquecedor do sensor queimado",
+"Fusível",
+"Chicote"
+]
+},
+"P0031": {
+"d": "Aquecedor do sensor B1S1 — sinal baixo",
+"s": 1,
+"c": [
+"Sensor",
+"Fusível",
+"Chicote em curto"
+]
+},
+"P0037": {
+"d": "Aquecedor da sonda B1S2 — sinal baixo",
+"s": 1,
+"c": [
+"Sonda pós-catalisador",
+"Fusível",
+"Chicote"
+]
+},
+"P0100": {
+"d": "Circuito do sensor de fluxo de ar (MAF)",
+"s": 2,
+"c": [
+"Sensor MAF",
+"Conector",
+"Chicote"
+]
+},
+"P0101": {
+"d": "Sensor MAF fora da faixa esperada",
+"s": 2,
+"c": [
+"MAF sujo",
+"Entrada falsa de ar",
+"Filtro de ar entupido"
+]
+},
+"P0102": {
+"d": "Sensor MAF — sinal baixo",
+"s": 2,
+"c": [
+"MAF",
+"Conector solto",
+"Chicote"
+]
+},
+"P0103": {
+"d": "Sensor MAF — sinal alto",
+"s": 2,
+"c": [
+"MAF",
+"Curto no chicote"
+]
+},
+"P0105": {
+"d": "Circuito do sensor de pressão do coletor (MAP)",
+"s": 2,
+"c": [
+"Sensor MAP",
+"Mangueira de vácuo",
+"Chicote"
+]
+},
+"P0106": {
+"d": "Sensor MAP fora da faixa esperada",
+"s": 2,
+"c": [
+"Sensor MAP",
+"Vazamento de vácuo"
+]
+},
+"P0110": {
+"d": "Circuito do sensor de temperatura do ar admitido",
+"s": 1,
+"c": [
+"Sensor IAT (geralmente no MAF)",
+"Conector"
+]
+},
+"P0112": {
+"d": "Sensor de temperatura do ar — sinal baixo",
+"s": 1,
+"c": [
+"Sensor",
+"Curto no chicote"
+]
+},
+"P0113": {
+"d": "Sensor de temperatura do ar — sinal alto",
+"s": 1,
+"c": [
+"Sensor",
+"Conector solto"
+]
+},
+"P0115": {
+"d": "Circuito do sensor de temperatura do motor",
+"s": 2,
+"c": [
+"Sensor ECT",
+"Chicote"
+]
+},
+"P0116": {
+"d": "Sensor de temperatura do motor fora da faixa",
+"s": 2,
+"c": [
+"Sensor ECT",
+"Válvula termostática"
+]
+},
+"P0117": {
+"d": "Sensor de temperatura do motor — sinal baixo",
+"s": 2,
+"c": [
+"Sensor",
+"Curto no chicote"
+]
+},
+"P0118": {
+"d": "Sensor de temperatura do motor — sinal alto",
+"s": 2,
+"c": [
+"Sensor",
+"Conector solto"
+]
+},
+"P0120": {
+"d": "Circuito do sensor de posição da borboleta (TPS)",
+"s": 2,
+"c": [
+"Corpo de borboleta",
+"Chicote"
+]
+},
+"P0121": {
+"d": "Sensor da borboleta fora da faixa",
+"s": 2,
+"c": [
+"Corpo de borboleta sujo ou defeituoso"
+]
+},
+"P0122": {
+"d": "Sensor da borboleta — sinal baixo",
+"s": 2,
+"c": [
+"Corpo de borboleta",
+"Chicote"
+]
+},
+"P0123": {
+"d": "Sensor da borboleta — sinal alto",
+"s": 2,
+"c": [
+"Corpo de borboleta",
+"Chicote"
+]
+},
+"P0125": {
+"d": "Temperatura do motor insuficiente para malha fechada",
+"s": 1,
+"c": [
+"Válvula termostática aberta",
+"Sensor ECT"
+]
+},
+"P0128": {
+"d": "Motor demora a aquecer (abaixo da temperatura da válvula termostática)",
+"s": 1,
+"c": [
+"Válvula termostática presa aberta",
+"Sensor de temperatura",
+"Ventoinha ligada direto"
+]
+},
+"P0130": {
+"d": "Circuito da sonda/sensor A/F B1S1",
+"s": 1,
+"c": [
+"Sensor",
+"Chicote",
+"Vazamento no escapamento"
+]
+},
+"P0133": {
+"d": "Sonda B1S1 com resposta lenta",
+"s": 1,
+"c": [
+"Sonda envelhecida",
+"Vazamento no escapamento"
+]
+},
+"P0134": {
+"d": "Sonda B1S1 sem atividade",
+"s": 1,
+"c": [
+"Sonda",
+"Aquecedor",
+"Chicote"
+]
+},
+"P0136": {
+"d": "Circuito da sonda B1S2 (pós-catalisador)",
+"s": 1,
+"c": [
+"Sonda",
+"Chicote"
+]
+},
+"P0137": {
+"d": "Sonda B1S2 — tensão baixa",
+"s": 1,
+"c": [
+"Sonda",
+"Vazamento no escapamento antes da sonda"
+]
+},
+"P0138": {
+"d": "Sonda B1S2 — tensão alta",
+"s": 1,
+"c": [
+"Sonda",
+"Mistura rica"
+]
+},
+"P0139": {
+"d": "Sonda B1S2 com resposta lenta",
+"s": 1,
+"c": [
+"Sonda envelhecida"
+]
+},
+"P0141": {
+"d": "Aquecedor da sonda B1S2",
+"s": 1,
+"c": [
+"Sonda",
+"Fusível",
+"Chicote"
+]
+},
+"P0171": {
+"d": "Mistura muito pobre, banco 1",
+"s": 2,
+"c": [
+"Entrada falsa de ar (mangueiras, junta do coletor)",
+"Sensor MAF sujo",
+"Bico injetor entupido",
+"Bomba ou filtro de combustível",
+"Combustível adulterado"
+]
+},
+"P0172": {
+"d": "Mistura muito rica, banco 1",
+"s": 2,
+"c": [
+"Bico injetor pingando",
+"Sensor A/F/sonda",
+"Pressão de combustível alta",
+"Filtro de ar entupido"
+]
+},
+"P0200": {
+"d": "Circuito dos bicos injetores",
+"s": 2,
+"c": [
+"Bico",
+"Chicote",
+"ECU"
+]
+},
+"P0201": {
+"d": "Circuito do bico injetor do cilindro 1",
+"s": 2,
+"c": [
+"Bico",
+"Conector",
+"Chicote"
+]
+},
+"P0202": {
+"d": "Circuito do bico injetor do cilindro 2",
+"s": 2,
+"c": [
+"Bico",
+"Conector",
+"Chicote"
+]
+},
+"P0203": {
+"d": "Circuito do bico injetor do cilindro 3",
+"s": 2,
+"c": [
+"Bico",
+"Conector",
+"Chicote"
+]
+},
+"P0204": {
+"d": "Circuito do bico injetor do cilindro 4",
+"s": 2,
+"c": [
+"Bico",
+"Conector",
+"Chicote"
+]
+},
+"P0222": {
+"d": "Sensor B da borboleta — sinal baixo",
+"s": 2,
+"c": [
+"Corpo de borboleta",
+"Chicote"
+]
+},
+"P0223": {
+"d": "Sensor B da borboleta — sinal alto",
+"s": 2,
+"c": [
+"Corpo de borboleta",
+"Chicote"
+]
+},
+"P0300": {
+"d": "Falhas de combustão aleatórias/múltiplos cilindros",
+"s": 3,
+"c": [
+"Velas",
+"Bobinas",
+"Mistura pobre",
+"Combustível ruim",
+"Compressão baixa"
+]
+},
+"P0301": {
+"d": "Falha de combustão no cilindro 1",
+"s": 3,
+"c": [
+"Vela",
+"Bobina",
+"Bico injetor",
+"Compressão"
+]
+},
+"P0302": {
+"d": "Falha de combustão no cilindro 2",
+"s": 3,
+"c": [
+"Vela",
+"Bobina",
+"Bico injetor",
+"Compressão"
+]
+},
+"P0303": {
+"d": "Falha de combustão no cilindro 3",
+"s": 3,
+"c": [
+"Vela",
+"Bobina",
+"Bico injetor",
+"Compressão"
+]
+},
+"P0304": {
+"d": "Falha de combustão no cilindro 4",
+"s": 3,
+"c": [
+"Vela",
+"Bobina",
+"Bico injetor",
+"Compressão"
+]
+},
+"P0305": {
+"d": "Falha de combustão no cilindro 5",
+"s": 3,
+"c": [
+"Vela",
+"Bobina",
+"Bico injetor",
+"Compressão"
+]
+},
+"P0306": {
+"d": "Falha de combustão no cilindro 6",
+"s": 3,
+"c": [
+"Vela",
+"Bobina",
+"Bico injetor",
+"Compressão"
+]
+},
+"P0325": {
+"d": "Circuito do sensor de detonação",
+"s": 1,
+"c": [
+"Sensor de detonação",
+"Chicote"
+]
+},
+"P0327": {
+"d": "Sensor de detonação — sinal baixo",
+"s": 1,
+"c": [
+"Sensor",
+"Conector",
+"Torque de aperto"
+]
+},
+"P0328": {
+"d": "Sensor de detonação — sinal alto",
+"s": 1,
+"c": [
+"Sensor",
+"Chicote"
+]
+},
+"P0335": {
+"d": "Circuito do sensor de rotação (virabrequim)",
+"s": 3,
+"c": [
+"Sensor de rotação",
+"Roda fônica",
+"Chicote"
+]
+},
+"P0339": {
+"d": "Sensor de rotação intermitente",
+"s": 2,
+"c": [
+"Sensor",
+"Conector com mau contato"
+]
+},
+"P0340": {
+"d": "Circuito do sensor de fase (comando de válvulas)",
+"s": 2,
+"c": [
+"Sensor de fase",
+"Chicote",
+"Corrente de comando"
+]
+},
+"P0351": {
+"d": "Circuito primário da bobina do cilindro 1",
+"s": 3,
+"c": [
+"Bobina",
+"Chicote"
+]
+},
+"P0352": {
+"d": "Circuito primário da bobina do cilindro 2",
+"s": 3,
+"c": [
+"Bobina",
+"Chicote"
+]
+},
+"P0353": {
+"d": "Circuito primário da bobina do cilindro 3",
+"s": 3,
+"c": [
+"Bobina",
+"Chicote"
+]
+},
+"P0354": {
+"d": "Circuito primário da bobina do cilindro 4",
+"s": 3,
+"c": [
+"Bobina",
+"Chicote"
+]
+},
+"P0400": {
+"d": "Fluxo do sistema EGR",
+"s": 1,
+"c": [
+"Válvula EGR",
+"Passagens obstruídas"
+]
+},
+"P0420": {
+"d": "Eficiência do catalisador abaixo do limite, banco 1",
+"s": 1,
+"c": [
+"Catalisador desgastado",
+"Sonda pós-catalisador",
+"Vazamento no escapamento",
+"Falhas de combustão anteriores"
+]
+},
+"P0440": {
+"d": "Sistema evaporativo (EVAP)",
+"s": 0,
+"c": [
+"Tampa do tanque",
+"Válvula de purga",
+"Mangueiras do cânister"
+]
+},
+"P0441": {
+"d": "Fluxo de purga do EVAP incorreto",
+"s": 0,
+"c": [
+"Válvula de purga (canister)",
+"Mangueiras"
+]
+},
+"P0442": {
+"d": "Pequeno vazamento no sistema EVAP",
+"s": 0,
+"c": [
+"Tampa do tanque mal fechada",
+"Mangueira trincada"
+]
+},
+"P0446": {
+"d": "Controle de ventilação do EVAP",
+"s": 0,
+"c": [
+"Válvula de ventilação",
+"Cânister"
+]
+},
+"P0455": {
+"d": "Grande vazamento no sistema EVAP",
+"s": 0,
+"c": [
+"Tampa do tanque aberta ou sem vedação",
+"Mangueira solta"
+]
+},
+"P0456": {
+"d": "Vazamento muito pequeno no sistema EVAP",
+"s": 0,
+"c": [
+"Tampa do tanque",
+"Vedações"
+]
+},
+"P0500": {
+"d": "Sensor de velocidade do veículo",
+"s": 2,
+"c": [
+"Sensor de velocidade",
+"Sinal do ABS",
+"Chicote"
+]
+},
+"P0505": {
+"d": "Controle da marcha lenta",
+"s": 1,
+"c": [
+"Corpo de borboleta sujo",
+"Entrada falsa de ar"
+]
+},
+"P0506": {
+"d": "Marcha lenta abaixo do esperado",
+"s": 1,
+"c": [
+"Corpo de borboleta sujo",
+"Carga elétrica alta"
+]
+},
+"P0507": {
+"d": "Marcha lenta acima do esperado",
+"s": 1,
+"c": [
+"Entrada falsa de ar",
+"Corpo de borboleta"
+]
+},
+"P0560": {
+"d": "Tensão do sistema",
+"s": 2,
+"c": [
+"Bateria",
+"Alternador",
+"Cabos e terminais"
+]
+},
+"P0562": {
+"d": "Tensão do sistema baixa",
+"s": 2,
+"c": [
+"Bateria fraca",
+"Alternador",
+"Terminais oxidados"
+]
+},
+"P0563": {
+"d": "Tensão do sistema alta",
+"s": 2,
+"c": [
+"Regulador do alternador"
+]
+},
+"P0600": {
+"d": "Falha de comunicação interna da ECU",
+"s": 2,
+"c": [
+"ECU",
+"Alimentação/aterramento"
+]
+},
+"P0604": {
+"d": "Memória RAM da ECU",
+"s": 2,
+"c": [
+"ECU"
+]
+},
+"P0606": {
+"d": "Processador da ECU",
+"s": 3,
+"c": [
+"ECU",
+"Alimentação/aterramento"
+]
+},
+"P0607": {
+"d": "Desempenho do módulo de controle",
+"s": 2,
+"c": [
+"ECU"
+]
+},
+"P0700": {
+"d": "Falha no sistema de transmissão (consulte o módulo do câmbio)",
+"s": 2,
+"c": [
+"Código gravado no módulo do câmbio — leia o câmbio"
+]
+},
+"P0705": {
+"d": "Sensor de posição da alavanca do câmbio",
+"s": 2,
+"c": [
+"Interruptor de posição (inibidor)",
+"Regulagem do cabo"
+]
+},
+"P0710": {
+"d": "Sensor de temperatura do fluido do câmbio",
+"s": 1,
+"c": [
+"Sensor",
+"Chicote"
+]
+},
+"P0715": {
+"d": "Sensor de rotação de entrada do câmbio",
+"s": 2,
+"c": [
+"Sensor",
+"Chicote"
+]
+},
+"P0720": {
+"d": "Sensor de rotação de saída do câmbio",
+"s": 2,
+"c": [
+"Sensor",
+"Chicote"
+]
+},
+"P0741": {
+"d": "Embreagem do conversor de torque",
+"s": 2,
+"c": [
+"Fluido",
+"Solenoide",
+"Conversor"
+]
+},
+"P0841": {
+"d": "Sensor de pressão do fluido do câmbio",
+"s": 2,
+"c": [
+"Sensor",
+"Fluido baixo"
+]
+},
+"P0962": {
+"d": "Solenoide de pressão A — sinal baixo",
+"s": 2,
+"c": [
+"Solenoide",
+"Chicote"
+]
+},
+"P2111": {
+"d": "Atuador da borboleta travado aberto",
+"s": 3,
+"c": [
+"Corpo de borboleta",
+"Sujeira"
+]
+},
+"P2112": {
+"d": "Atuador da borboleta travado fechado",
+"s": 3,
+"c": [
+"Corpo de borboleta",
+"Sujeira"
+]
+},
+"P2118": {
+"d": "Corrente do motor da borboleta",
+"s": 3,
+"c": [
+"Corpo de borboleta",
+"Chicote"
+]
+},
+"P2135": {
+"d": "Correlação entre os sensores A e B da borboleta",
+"s": 3,
+"c": [
+"Corpo de borboleta",
+"Chicote"
+]
+},
+"P2138": {
+"d": "Correlação entre os sensores do pedal do acelerador",
+"s": 3,
+"c": [
+"Pedal do acelerador",
+"Chicote"
+]
+},
+"P2195": {
+"d": "Sensor A/F B1S1 travado em pobre",
+"s": 1,
+"c": [
+"Sensor A/F",
+"Entrada falsa de ar",
+"Vazamento no escapamento"
+]
+},
+"P2196": {
+"d": "Sensor A/F B1S1 travado em rico",
+"s": 1,
+"c": [
+"Sensor A/F",
+"Bico injetor pingando"
+]
+},
+"P2237": {
+"d": "Circuito positivo da bomba de corrente do sensor A/F B1S1",
+"s": 1,
+"c": [
+"Sensor A/F",
+"Chicote"
+]
+},
+"P2238": {
+"d": "Sensor A/F B1S1 — circuito positivo baixo",
+"s": 1,
+"c": [
+"Sensor A/F",
+"Chicote"
+]
+},
+"P2240": {
+"d": "Sensor A/F B1S1 — circuito positivo alto",
+"s": 1,
+"c": [
+"Sensor A/F",
+"Chicote"
+]
+},
+"P2241": {
+"d": "Sensor A/F B1S1 — circuito negativo baixo",
+"s": 1,
+"c": [
+"Sensor A/F",
+"Chicote"
+]
+},
+"P2252": {
+"d": "Sensor A/F B1S1 — referência de terra baixa",
+"s": 1,
+"c": [
+"Sensor A/F",
+"Chicote"
+]
+},
+"P2414": {
+"d": "Sensor de gases de escape fora da faixa",
+"s": 1,
+"c": [
+"Vazamento no escapamento",
+"Sensor"
+]
+},
+"P2610": {
+"d": "Temporizador interno da ECU",
+"s": 1,
+"c": [
+"ECU",
+"Bateria desconectada recentemente"
+]
+},
+"U0001": {
+"d": "Barramento CAN de alta velocidade",
+"s": 2,
+"c": [
+"Chicote",
+"Módulo com defeito na rede"
+]
+},
+"U0100": {
+"d": "Perda de comunicação com a ECU do motor",
+"s": 3,
+"c": [
+"Alimentação da ECU",
+"Chicote CAN"
+]
+},
+"U0101": {
+"d": "Perda de comunicação com o módulo do câmbio",
+"s": 2,
+"c": [
+"Módulo do câmbio",
+"Chicote CAN"
+]
+},
+"U0121": {
+"d": "Perda de comunicação com o módulo do ABS",
+"s": 2,
+"c": [
+"Módulo ABS",
+"Fusível",
+"Chicote CAN"
+]
+},
+"U0140": {
+"d": "Perda de comunicação com o módulo da carroceria",
+"s": 1,
+"c": [
+"Módulo da carroceria",
+"Chicote"
+]
+},
+"U0155": {
+"d": "Perda de comunicação com o painel de instrumentos",
+"s": 1,
+"c": [
+"Painel",
+"Chicote"
+]
+}
+}
